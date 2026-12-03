@@ -6,7 +6,7 @@ import '../../data/models/recipe_model.dart';
 
 class RecipesLocalDataSourceImpl implements RecipesLocalDataSource {
   final AppDatabase db;
-
+  final int test;
   RecipesLocalDataSourceImpl(this.db);
 
   @override
